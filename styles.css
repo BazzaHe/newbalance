@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap');
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.SupportBox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+  min-height: 400px;
+  padding: 20px
+}
+
+.box {
+  background-color: white;
+  border-left: 5px solid #e21836;
+  color: black;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: 24px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  flex-direction: column;
+  border-radius: 5px;
+  padding: 20px;    
+
+}
+
+.box button {
+  background-color: #e21836;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.box button:hover {
+  background-color: darkred;
+}
+
+.box-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.btn-view-all {
+  background: none;
+  border: 1px solid grey;
+  padding: 3px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 20px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.btn-view-all:hover {
+  background-color: #f0f0f0;
+}
+
+/* Action buttons */
+.btn-action {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-action:hover {
+  background-color: darkred;
+}
+
+/* Box paragraph text */
+.box p {
+  font-size: 13px;
+  color: grey;
+  margin-top: 8px;
+}
+.header {
+  background-color: rgb(255, 255, 255);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  /*border-radius: 0 0 10px 10px;*/
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.header img {
+  height: 40px;
+}
+
+.header input {
+  padding: 8px 15px;
+  border: 1px solid grey;
+  border-radius: 20px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+  width: 200px;
+  margin-left: auto;
+}
+
+.ticket-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  width: 100%;
+}
+
+.ticket-id {
+  font-size: 11px;
+  color: grey;
+  white-space: nowrap;
+}
+
+.ticket-info {
+  flex: 1;
+}
+
+.ticket-info strong {
+  font-size: 14px;
+}
+
+.ticket-info p {
+  font-size: 12px;
+  color: grey;
+  margin: 0;
+}
+
+.status {
+  font-size: 12px;
+}
+
+.box:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0px 15px rgba(0,0,0,0.4);
+}
+
+.spanning-box {
+  background: white;
+  margin: 0 20px 20px 20px;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  border-left: 5px solid #e21836;
+}
+
+.chatbot-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 55px;
+  height: 55px;
+  background: #e21836;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chatbot-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.report label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px;
+}
+#one {
+    margin:10px
+}
+
+.report {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: 10px 20px;
+    padding: 20px;
+    max-width: 700px;
+}
+
+.report label {
+    display: contents;
+}
+
+.report label > *:first-child {
+    grid-column: 1;
+    padding: 7px 0;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.report label > *:last-child {
+    grid-column: 2;
+}
+
+.report input[type="text"],
+.report select,
+.report textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 10px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+.report input[type="file"] {
+    grid-column: 2;
+}
+
+#one {
+    grid-column: 1 / -1;
+    margin: 10px 0;
+    font-size: 13px;
+    color: grey;
+}
+
+

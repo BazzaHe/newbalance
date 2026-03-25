@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TechDesk – Agent Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="agent-styles.css">
+</head>
+<body>
+
+<div class="header">
+  <img src="images.png" alt="New Balance Logo">
+  <h1 style="border-left: 2px solid grey; padding: 10px;">TechDesk | Agent View</h1>
+  <input type="text" placeholder="Search...">
+  <img src="profile.jpg">
+</div>
+
+<div class="stats-strip">
+  <div class="stat-card">
+    <div class="stat-number red">2</div>
+    <div class="stat-label">Overdue based on your SLA</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number red">4</div>
+    <div class="stat-label">Due Today</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-number">32</div>
+    <div class="stat-label">Open Tickets</div>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-number red">16</div>
+    <div class="stat-label">Unassigned</div>
+  </div>
+</div>
+
+<div class="agent-grid">
+  <div class="box">
+    <div class="box-header">
+      <h3>Ticket Queue</h3>
+      <button class="btn-view-all">View All</button>
+    </div>
+    <p>All unassigned incoming tickets</p>
+
+    <div class="ticket-item">
+      <span class="ticket-id">ID</span>
+      <div class="ticket-info">
+        <strong>Issue</strong>
+        <p>Time ago</p>
+      </div>
+      <span class="status awaiting">Unassigned</span>
+    </div>
+
+    <div class="ticket-item">
+      <span class="ticket-id">ID</span>
+      <div class="ticket-info">
+        <strong>Issue</strong>
+        <p>Time ago</p>
+      </div>
+      <span class="status awaiting">Unassigned</span>
+    </div>
+  </div>
+
+  <div class="box">
+    <div class="box-header">
+      <h3>My Assigned Tickets</h3>
+      <button class="btn-view-all">View All</button>
+    </div>
+    <p>Tickets currently assigned to you</p>
+    <div class="ticket-item">
+      <span class="ticket-id">ID</span>
+      <div class="ticket-info">
+        <strong>Issue</strong>
+        <p>Time ago</p>
+      </div>
+      <span class="status in-progress">In Progress</span>
+    </div>
+
+    <div class="ticket-item">
+      <span class="ticket-id">ID</span>
+      <div class="ticket-info">
+        <strong>Issue</strong>
+        <p>Time ago</p>
+      </div>
+      <span class="status awaiting">Awaiting Approval</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

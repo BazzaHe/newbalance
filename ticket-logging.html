@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<head>
+<meta charset="utf-8">
+<title>NewBalanceITSMMockUp</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+  <img src="images.png" alt="New Balance Logo">
+  <h1 style="border-left: 2px solid grey; padding: 10px;">TrackSTA</h1>
+  <input type="text" placeholder="Search...">
+  <img src="profile.jpg">
+</div>
+<div class="report">
+    <label>Name<input type="text" value="Harry Benson"></label>
+    <label>Number<input type="text" value="07745784329"></label>
+    <label>Email<input type="text" value="harrybenson1324@gmail.com"></label>
+    <label>Department<input type="text" value="IT"></label>
+    <label>Location<input type="text" value="Warrington"></label>
+    <label>Summary of Issue<input type="text" style="width:500px"></label>
+    <label>Number of people affected
+        <select id="numberOfPeople">
+            <option>Select...</option>
+            <option>Just me</option>
+            <option>My team</option>
+            <option>My department</option>
+            <option>Multiple departments/whole site</option>
+        </select>
+    </label>
+    <label>Type 
+        <select id="type">
+            <option>Select...</option>
+            <option>Question</option>
+            <option>Incident</option>
+            <option>Problem</option>
+        </select>
+    </label>
+    <label>Category
+        <select id="category" onchange="updateSubcategory()">
+        <option value="">Select Category</option>
+        <option value="hardware">Hardware</option>
+        <option value="software">Software</option>
+        <option value="network">Network</option>
+        <option value="permissions">Permissions</option>
+        <option value="newStarters">New Starters</option>
+        <option value="leavers">Leavers</option>
+        <option value="other">Other</option>
+        </select>
+        </label>
+
+        <label>Sub Category
+        <select id="subcategory">
+        <option value="">Select Subcategory</option>
+        </select>
+    </label>
+    <p id="one">Please provide us with as many details as you can.
+        Details such as the full name of the application and what you were trying to do are helpful if we need to troubleshoot an issue with software. It can also make a difference whether you are onsite / using Eduroam / using VPN etc. so tell us about this as well.
+        You can also attach a screenshot of any error message you get.</p>
+    <label>Details of the incident<textarea style="width:500px; height:250px"></textarea></label>
+    <label>Attachment <input type="file"></label>
+
+</div>
+<script src="script.js"></script>
+</body>
